@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/silent_slate_7153), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Other Way Around](./practice/python/the-other-way-around) | Python | Medium | 2026-12-27 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-12-27 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-12-27 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-12-27 |
