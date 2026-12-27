@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/silent_slate_7153), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where Quality Breaks](./practice/spark/where-quality-breaks) | Spark | Medium | 2026-12-27 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-12-27 |
 | [Weekend Warriors](./practice/spark/weekend-warriors) | Spark | Medium | 2026-12-27 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-12-27 |
