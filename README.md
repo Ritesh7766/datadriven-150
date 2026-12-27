@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/silent_slate_7153), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Weekend Warriors](./practice/spark/weekend-warriors) | Spark | Medium | 2026-12-27 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-12-27 |
 | [Double Vision](./practice/spark/double-vision) | Spark | Medium | 2026-12-27 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-27 |
