@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/silent_slate_7153), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-12-27 |
 | [Blast Radius](./practice/spark/blast-radius) | Spark | Hard | 2026-12-23 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-23 |
 | [Cold Hard Fridays](./practice/spark/cold-hard-fridays) | Spark | Hard | 2026-12-23 |
