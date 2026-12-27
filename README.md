@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/silent_slate_7153), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Any Sign of Life](./practice/sql/any-sign-of-life) | SQL | Hard | 2026-12-23 |
 | [The Premium Shelf](./practice/spark/the-premium-shelf) | Spark | Hard | 2026-12-23 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-12-23 |
 
