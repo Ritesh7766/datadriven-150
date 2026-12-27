@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/silent_slate_7153), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Double Vision](./practice/spark/double-vision) | Spark | Medium | 2026-12-27 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-12-27 |
 | [Sight Unseen](./practice/spark/sight-unseen) | Spark | Medium | 2026-12-27 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-12-27 |
