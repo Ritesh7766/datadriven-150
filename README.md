@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/silent_slate_7153), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-12-27 |
 | [Friends in Low Standing](./practice/spark/friends-in-low-standing) | Spark | Medium | 2026-12-27 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-27 |
 | [Where Quality Breaks](./practice/spark/where-quality-breaks) | Spark | Medium | 2026-12-27 |

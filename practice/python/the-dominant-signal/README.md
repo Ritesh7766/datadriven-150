@@ -1,0 +1,17 @@
+# The Dominant Signal
+
+*The sensor keeps bringing it up*
+
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_dominant_signal)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-27 |
+| Accepted | on the 5th submission |
+| Time | under a minute |
+| Hints | none |
+| Concepts | Collections, Dictionaries, Frequency Counting, List Comprehension |
+
+The accepted solution is in [`solution.py`](./solution.py).
