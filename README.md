@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/silent_slate_7153), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-23 |
 | [Cold Hard Fridays](./practice/spark/cold-hard-fridays) | Spark | Hard | 2026-12-23 |
 | [Cold Hard Fridays](./practice/sql/cold-hard-fridays) | SQL | Hard | 2026-12-23 |
 | [Any Sign of Life](./practice/spark/any-sign-of-life) | Spark | Hard | 2026-12-23 |
